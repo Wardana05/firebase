@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "844951243866",
+    "project_id": "ecanteen-virdan",
+    "storage_bucket": "ecanteen-virdan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:844951243866:android:e71efb23bd823486cb9c63",
+        "android_client_info": {
+          "package_name": "com.example.e_canteen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDs0Xo7GchduRGsmtUcfqLC3nGn7kbxYOQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
